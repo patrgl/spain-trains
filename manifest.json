@@ -4,5 +4,15 @@
   "version": "1.0.0",
   "description": "Spanish metro, light rail, tram, Cercanías and metre-gauge rolling stock.",
   "author": { "name": "patrgl" },
-  "main": "index.js"
+  "main": "index.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/patrgl/spain-trains"
+  },
+  "keywords": ["subway-builder", "mod"],
+  "subwayBuilderVersion": ">=1.8.0",
+  "dependencies": {
+    "subway-builder": ">=1.8.0"
+  }
 }
