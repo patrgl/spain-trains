@@ -1,3 +1,5 @@
+This mod adds many different trains used throughout Spain. A lot are compatible with eachtoher in order to replicate real life service patterns, so you can use the table below as a reference of what can be used with what.
+
 | Name                              | Possible config                                 | Compatible with                                                                                     | Grade crossings | Capacity per car |
 | --------------------------------- | ----------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------- | ---------------- |
 | Madrid Metro Series 2000 (Narrow) | 4 or 6 cars                                     | Madrid Metro Series 3000 (Narrow), Madrid Metro Series 7000 (Wide), Madrid Metro Series 8000 (Wide) | No              | 125              |
@@ -17,5 +19,3 @@
 | Civia 462                         | 2 cars (1 set) or 4 cars (two units in tandem)  | Civia 465, Civia 464, Civia 463, Renfe Series 447, Renfe Series 453                                 | Yes             | 190              |
 | Renfe Series 447                  | 3 cars (1 set) or 6 cars (two units in tandem)  | Civia 465, Civia 464, Civia 463, Civia 462, Renfe Series 453                                        | Yes             | 215              |
 | Renfe Series 453                  | 4 cars (1 set) or 8 cars (two units in tandem)  | Civia 465, Civia 464, Civia 463, Civia 462, Renfe Series 447                                        | Yes             | 230              |
-
-test
