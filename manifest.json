@@ -10,7 +10,7 @@
     "type": "git",
     "url": "https://github.com/patrgl/spain-trains"
   },
-  "keywords": ["subway-builder", "mod"],
+  "keywords": ["subway-builder", "mod", "spain"],
   "subwayBuilderVersion": ">=1.8.0",
   "dependencies": {
     "subway-builder": ">=1.8.0"
