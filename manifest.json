@@ -3,6 +3,6 @@
   "name": "Spain Trains",
   "version": "1.0.0",
   "description": "Spanish metro, tram, Cercanías and metre-gauge rolling stock.",
-  "author": { "name": "Spain Trains" },
+  "author": { "name": "patrgl" },
   "main": "index.js"
 }
