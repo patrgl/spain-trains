@@ -10,7 +10,6 @@
   const kmh = (v) => v / 3.6; // km/h -> m/s
   const STATION_MARGIN = 4; // m of slack so the longest train fits at the max platform length
 
-  // Used only if a built-in base type is missing. Values taken from the docs' light-rail example.
   const FALLBACK = {
     description: "",
     stats: {
