@@ -239,7 +239,7 @@
       id: ID.m3000,
       name: "Madrid Metro Series 3000 (Narrow)",
       description:
-        "CAF 3000 narrow-profile family, six-car sets. Runs on narrow and wide profile track.",
+        "CAF 3000 narrow-profile family, four or six-car sets. Runs on narrow and wide profile track.",
       color: "#1d4ed8",
       roofStyle: "boxy",
       compat: NARROW_COMPAT,
@@ -252,6 +252,7 @@
         maxDeceleration: 1.2,
         capacityPerCar: 135,
         tphLimit: 40,
+        defaultCars: 4,
       },
     },
 
