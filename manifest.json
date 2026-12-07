@@ -1,7 +1,7 @@
 {
   "id": "spain-trains",
   "name": "Spain Trains",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Spanish metro, light rail, tram, Cercanías and metre-gauge rolling stock.",
   "author": { "name": "patrgl" },
   "main": "index.js",
