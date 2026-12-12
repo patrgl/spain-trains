@@ -929,7 +929,7 @@
       tracks: [ID.ibElec],
       name: "Renfe Series 446",
       description:
-        "CAF/MACOSA 446 three-car EMU (76 m), Madrid, Sevilla, San Sebastian and Bilbao Cercanias. Three-car sets only.",
+        "CAF/MACOSA 446 three-car EMU (76 m), Madrid, Sevilla, San Sebastian and Bilbao Cercanias. Three-car sets, 6 coupled.",
       color: "#b45309",
       stats: {
         ...CERC_COMMON,
