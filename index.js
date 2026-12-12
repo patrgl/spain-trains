@@ -962,7 +962,7 @@
         maxSpeedLocalStation: kmh(80),
         maxAcceleration: 0.9,
         maxDeceleration: 1.0,
-        trainWidth: 2.9,
+        trainWidth: 2.94,
         minCars: 3,
         maxCars: 6,
         carsPerCarSet: 3,
